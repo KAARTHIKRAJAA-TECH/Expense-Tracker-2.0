@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 24 33% 97%;
+    --foreground: 215 28% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 12%;
+
+    --primary: 167 68% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 24 15% 92%;
+    --secondary-foreground: 215 28% 14%;
+
+    --muted: 24 12% 92%;
+    --muted-foreground: 215 8% 44%;
+
+    --accent: 167 55% 90%;
+    --accent-foreground: 167 60% 24%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 150 68% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 24 15% 88%;
+    --input: 24 15% 88%;
+    --ring: 167 68% 36%;
+
+    --radius: 0.85rem;
+
+    --sidebar-background: 206 36% 18%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 167 68% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 206 30% 24%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 206 28% 28%;
+    --sidebar-ring: 167 68% 36%;
+  }
+
+  .dark {
+    --background: 210 24% 10%;
+    --foreground: 24 20% 95%;
+
+    --card: 210 24% 14%;
+    --card-foreground: 24 20% 95%;
+
+    --popover: 210 24% 14%;
+    --popover-foreground: 24 20% 95%;
+
+    --primary: 167 68% 44%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 18% 18%;
+    --secondary-foreground: 24 20% 95%;
+
+    --muted: 210 18% 18%;
+    --muted-foreground: 24 10% 60%;
+
+    --accent: 167 28% 22%;
+    --accent-foreground: 167 60% 80%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 150 58% 38%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 80% 40%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 210 18% 18%;
+    --input: 210 18% 18%;
+    --ring: 167 68% 44%;
+
+    --sidebar-background: 210 22% 12%;
+    --sidebar-foreground: 24 20% 90%;
+    --sidebar-primary: 167 68% 44%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 18% 18%;
+    --sidebar-accent-foreground: 24 20% 90%;
+    --sidebar-border: 210 18% 18%;
+    --sidebar-ring: 167 68% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    background-image:
+      radial-gradient(1200px 500px at 10% -10%, hsl(var(--accent) / 0.35), transparent 55%),
+      radial-gradient(900px 500px at 110% 10%, hsl(var(--primary) / 0.18), transparent 55%);
+    background-attachment: fixed;
+  }
+}
